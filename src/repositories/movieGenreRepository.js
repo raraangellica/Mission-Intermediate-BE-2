@@ -7,7 +7,6 @@ const create = async (movie_id, genre_id) => {
   return result.rows[0];
 };
 
-// Membaca data relasi (banyak ke banyak)
 const getMovieGenreDetails = async () => {
   const query = `
     SELECT 

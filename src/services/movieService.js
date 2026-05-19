@@ -95,7 +95,7 @@ const updateMovie = async (id, data) => {
 
 // DELETE
 const deleteMovie = async (id) => {
-  await getMovieById(id); // Bisa melempar error kalau ternyata id tsb sudah dihapus
+  await getMovieById(id);
   return await movieRepo.deleteById(id);
 };
 

@@ -16,7 +16,7 @@ pool.connect((err, _, release) => {
     return console.error("❌ Gagal konek ke database:", err.message);
   }
   console.log("✅ Berhasil konek ke PostgreSQL!");
-  release(); // kembalikan koneksi ke pool
+  release();
 });
 
 export default pool;

@@ -25,16 +25,15 @@ const addUser = async (data) => {
   return await userRepo.create(username, password);
 };
 
-// UPDATE (Menangani edit data parsial)
 const updateUser = async (id, data) => {
-  await getUserById(id); // Cek dulu supaya tidak error silence
+  await getUserById(id);
   const { username, password } = data;
   return await userRepo.update(id, username, password);
 };
 
 // DELETE
 const deleteUser = async (id) => {
-  await getUserById(id); // Bisa melempar error kalau ternyata id tsb sudah dihapus
+  await getUserById(id);
   return await userRepo.deleteById(id);
 };
 

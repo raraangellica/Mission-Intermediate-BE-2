@@ -6,8 +6,6 @@ import * as userController from "./controllers/userController.js";
 import * as movieController from "./controllers/movieController.js";
 import * as genreController from "./controllers/genreController.js";
 import * as movieGenreController from "./controllers/movieGenreController.js";
-// import * as courseController from "./controllers/courseController.js";
-// import * as enrollmentController from "./controllers/enrollmentController.js";
 
 // -- USERS ENDPOINTS --
 router.get("/users", userController.getAll);
